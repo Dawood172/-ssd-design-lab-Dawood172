@@ -1,0 +1,13 @@
+@startuml
+class Student {
+  -studentId: String
+  -name: String
+  +registerCourse(c: Course): void
+}
+class Course {
+  -courseCode: String
+  -title: String
+  -credits: int
+}
+Student "0..*" -- "0..*" Course : registers
+@enduml
